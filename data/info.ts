@@ -35,7 +35,7 @@ I use Agile practices to align expectations, support collaboration, and keep del
 
 export const experiencesInfo = [
   {
-    date: "Dec 2025 - Present",
+    date: "Dec 2025 - Nov 2026",
     role: "Quality Engineer",
     company: "Averroes.ai",
     location: "Remote",
