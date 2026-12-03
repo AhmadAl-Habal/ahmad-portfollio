@@ -86,7 +86,7 @@ ahmad-portfollio/
 |- public/
 |  |- images/                            # Profile and project/gallery images
 |  |- favicon.ico, favicon.png           # Favicons
-|  `- resume.pdf                         # Downloadable resume
+|  `- Ahmad-Al-Habal.pdf                         # Downloadable resume
 |- styles/globals.css                    # Present but not imported by the App Router
 |- next.config.mjs
 |- tailwind.config.ts

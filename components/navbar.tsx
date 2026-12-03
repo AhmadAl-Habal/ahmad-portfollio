@@ -108,7 +108,7 @@ export default function Navbar() {
             <div className="ml-4 flex items-center space-x-2">
               <ModeToggle />
               <Button variant="outline" size="sm" asChild>
-                <a href="/resume.pdf" download={`${aboutMeInfo.name} resume.pdf`}>
+                <a href="/Ahmad-Al-Habal.pdf" download={`${aboutMeInfo.name} Ahmad-Al-Habal.pdf`}>
                   Resume <Download className="h-3 w-3" />
                 </a>
               </Button>
@@ -154,7 +154,7 @@ export default function Navbar() {
             ))}
             <div className="grid gap-2 px-3 pt-3">
               <Button variant="outline" size="sm" asChild>
-                <a href="/resume.pdf" download={`${aboutMeInfo.name} resume.pdf`}>
+                <a href="/Ahmad-Al-Habal.pdf" download={`${aboutMeInfo.name} Ahmad-Al-Habal.pdf`}>
                   Resume <Download className="h-3 w-3" />
                 </a>
               </Button>

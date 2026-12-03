@@ -80,7 +80,7 @@ export default function About() {
             </Button>
 
             <Button variant="outline" asChild>
-              <a href="/resume.pdf" download={`${aboutMeInfo.name} resume.pdf`}>
+              <a href="/Ahmad-Al-Habal.pdf" download={`${aboutMeInfo.name} Ahmad-Al-Habal.pdf`}>
                 Download Resume <Download className="h-4 w-4" />
               </a>
             </Button>
