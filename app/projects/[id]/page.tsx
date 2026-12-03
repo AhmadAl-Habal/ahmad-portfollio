@@ -1,14 +1,18 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import ProjectDetail from "@/components/project-detail";
-import { projectIds, projectsDetails, type ProjectId } from "@/data/info";
+import {
+  activeProjectIds,
+  projectsDetails,
+  type ProjectId,
+} from "@/data/info";
 
 type ProjectPageProps = {
   params: Promise<{ id: string }>;
 };
 
-function isProjectId(id: string): id is ProjectId {
-  return projectIds.includes(id as ProjectId);
+function isActiveProjectId(id: string): id is ProjectId {
+  return activeProjectIds.includes(id as ProjectId);
 }
 
 function getMetaDescription(description: string) {
@@ -22,7 +26,7 @@ function getMetaDescription(description: string) {
 }
 
 export function generateStaticParams() {
-  return projectIds.map((id) => ({ id }));
+  return activeProjectIds.map((id) => ({ id }));
 }
 
 export async function generateMetadata({
@@ -30,7 +34,7 @@ export async function generateMetadata({
 }: ProjectPageProps): Promise<Metadata> {
   const { id } = await params;
 
-  if (!isProjectId(id)) {
+  if (!isActiveProjectId(id)) {
     return {
       title: "Project Not Found",
     };
@@ -59,7 +63,7 @@ export async function generateMetadata({
 export default async function ProjectPage({ params }: ProjectPageProps) {
   const { id } = await params;
 
-  if (!isProjectId(id)) {
+  if (!isActiveProjectId(id)) {
     notFound();
   }
 

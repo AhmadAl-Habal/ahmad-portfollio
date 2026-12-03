@@ -13,7 +13,7 @@ import { Button } from "@/components/ui/button";
 import { ExternalLink } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
-import { projectsInfo } from "@/data/info";
+import { activeProjectsInfo } from "@/data/info";
 
 export default function Projects() {
   return (
@@ -30,7 +30,7 @@ export default function Projects() {
       </motion.div>
 
       <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-        {projectsInfo.map((project, index) => (
+        {activeProjectsInfo.map((project, index) => (
           <motion.div
             key={project.id}
             initial={{ opacity: 0, y: 20 }}

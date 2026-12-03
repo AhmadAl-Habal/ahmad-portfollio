@@ -201,7 +201,56 @@ export const skillCategoriesInfo = [
 
 export const projectsInfo = [
   {
+    id: "schs",
+    visible: true,
+    title: "SCHS",
+    description:
+      "Led the technical development of an Arabic-first healthcare platform, focusing on project ownership, backend architecture, secure content management, PostgreSQL integration, and scalable publishing workflows.",
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "PostgreSQL",
+      "Prisma",
+      "Tailwind CSS",
+    ],
+    image: "/images/schs/1.jpg",
+  },
+  {
+    id: "codeflex",
+    visible: true,
+    title: "CodeFlex",
+    description:
+      "Led the technical development of a bilingual computer retail platform, focusing on project ownership, backend architecture, secure administration, database operations, and customer purchase workflows.",
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "PostgreSQL",
+      "Prisma",
+      "Better Auth",
+      "Serverless APIs",
+    ],
+    image: "/images/codeflex/1.png",
+  },
+  {
+    id: "pixel-store",
+    visible: true,
+    title: "Pixel Store",
+    description:
+      "A bilingual electronics catalog and customer inquiry platform built with Next.js, serverless APIs, Prisma, and PostgreSQL for a real retail business.",
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "Serverless APIs",
+      "PostgreSQL",
+      "Prisma",
+      "Better Auth",
+      "Zod",
+    ],
+    image: "/images/pixel-store/1.png",
+  },
+  {
     id: "laploby",
+    visible: false,
     title: "E-commerce Store Template",
     description:
       "A lightweight e-commerce store template for browsing products, contacting the seller, and managing inventory through an admin panel.",
@@ -224,6 +273,7 @@ export const projectsInfo = [
   },
   {
     id: "jobby-finder",
+    visible: false,
     title: "Jobby Finder",
     description:
       "A React-based platform where developers can showcase profiles and companies can post job opportunities to connect talent with employers.",
@@ -244,6 +294,7 @@ export const projectsInfo = [
   },
   {
     id: "dashstack",
+    visible: false,
     title: "DashStack",
     description:
       "A responsive product management dashboard for adding, editing, and organizing warehouse inventory.",
@@ -264,6 +315,7 @@ export const projectsInfo = [
   },
   {
     id: "qa-stuff",
+    visible: true,
     title: "Quality Assurance Samples",
     description:
       "A collection of QA samples showcasing manual and automated testing practices with modern tools.",
@@ -283,6 +335,7 @@ export const projectsInfo = [
   },
   {
     id: "product-owner-stuff",
+    visible: true,
     title: "Systems Analysis and Management",
     description:
       "A collection of systems analysis and management samples using modern product and collaboration tools.",
@@ -300,6 +353,7 @@ export const projectsInfo = [
   },
   {
     id: "portfolio-template",
+    visible: false,
     title: "Portfolio Template",
     description:
       "A Next.js portfolio template for showcasing projects, skills, and experience in a clean, responsive design.",
@@ -308,6 +362,7 @@ export const projectsInfo = [
   },
   {
     id: "ai-powered-qa-agent",
+    visible: true,
     title: "AI-Powered QA Automation Agent",
     description:
       "A local-first QA automation agent that combines Playwright with Ollama to turn structured test intent into guided browser flows, deterministic assertions, and evidence-rich reports.",
@@ -325,6 +380,7 @@ export const projectsInfo = [
 ];
 
 export type ProjectDetailInfo = {
+  status: "active" | "archived";
   title: string;
   description: string;
   technologies: string[];
@@ -338,7 +394,158 @@ export type ProjectDetailInfo = {
 };
 
 export const projectsDetails = {
+  schs: {
+    status: "active",
+    title: "SCHS",
+    description: `SCHS is a live, full-stack healthcare platform developed for the Specialized Clinic for Hearing and Speech in Damascus, Syria.
+
+As Project Owner and Backend Engineer, Ahmad's role centers on technical planning, backend architecture, database integration, secure administration, and content management workflows.
+
+Built with Next.js, TypeScript, PostgreSQL, and Prisma, the platform combines an Arabic-first responsive website with a custom administrative Content Management System.
+
+The backend supports secure content administration, article publishing, database-backed content operations, image processing, and reliable content delivery.
+
+The public-facing platform provides information about hearing and speech services, diagnostic tests, educational articles, and direct clinic communication.
+
+The architecture emphasizes maintainability, security, SEO, performance, Arabic localization, and efficient content management.`,
+    technologies: [
+      "Next.js 15",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS 4",
+      "PostgreSQL",
+      "Prisma ORM",
+      "Framer Motion",
+      "Sharp",
+    ],
+    images: [
+      "/images/schs/1.jpg",
+      "/images/schs/2.png",
+      "/images/schs/3.png",
+      "/images/schs/4.png",
+      "/images/schs/5.png",
+    ],
+    responsibilities: `Role: Project Owner & Backend Engineer
+
+• Owned project planning and technical coordination.
+• Analyzed requirements and planned backend architecture and application structure.
+• Integrated PostgreSQL with Prisma ORM for database-backed content operations.
+• Developed custom CMS workflows for article creation, editing, and publishing.
+• Implemented secure admin authentication, authorization, and protected routes.
+• Supported server-side rendering, ISR, cache revalidation, and reliable content delivery.
+• Added Sharp-based image processing and optimization for cover images and galleries.
+• Supported SEO architecture, localized Arabic routing, data consistency, and maintainable backend operations.
+• Coordinated frontend requirements with backend functionality.`,
+    outcomes: `• Provides Arabic-first RTL healthcare content with localized routes.
+• Supports services, diagnostic information, educational articles, and direct clinic communication.
+• Provides secure CMS workflows for article publishing and content administration.
+• Uses PostgreSQL/Prisma-backed content operations with protected administrative access.
+• Includes SEO metadata, sitemap/redirect architecture, image processing, and cache-aware delivery.`,
+    limitations: `• The platform does not provide online appointment booking, online payments, or patient accounts.
+• No separately hosted backend service is claimed; backend functionality is part of the Next.js application.
+• No measurable performance or business outcomes are claimed.`,
+    deployment: "https://schs-sy.com/",
+  },
+  codeflex: {
+    status: "active",
+    title: "CodeFlex",
+    description: `CodeFlex is a live, bilingual computer retail and customer request platform developed for a real business.
+
+As Project Owner and Backend Engineer, Ahmad's involvement focuses on technical planning, backend architecture, database design, application security, and business workflow implementation. Built with Next.js, TypeScript, PostgreSQL, and Prisma, the system combines a responsive Arabic/English storefront with a secure administrative platform.
+
+Its backend supports authenticated management operations, validated customer requests, product and inventory data, media handling, and transactional database workflows. The platform includes advanced hardware filtering, dual-currency pricing, purchase request management, Cloudinary media integration, and first-party business analytics.
+
+The architecture prioritizes maintainability, data integrity, security, and practical retail operations without introducing unnecessary online checkout complexity.`,
+    technologies: [
+      "Next.js 16",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS 4",
+      "Server Actions",
+      "Route Handlers",
+      "PostgreSQL",
+      "Prisma ORM 7",
+      "Zod",
+      "Better Auth",
+      "Cloudinary",
+      "next-intl",
+      "Recharts",
+    ],
+    images: [
+      "/images/codeflex/1.png",
+      "/images/codeflex/2.png",
+      "/images/codeflex/3.png",
+      "/images/codeflex/4.png",
+      "/images/codeflex/5.png",
+      "/images/codeflex/6.png",
+    ],
+    responsibilities: `Role: Project Owner & Backend Engineer
+
+• Owned project planning, requirements analysis, and feature prioritization.
+• Designed the backend architecture and application structure.
+• Implemented Next.js Server Actions, Route Handlers, and server-side business logic.
+• Modeled PostgreSQL data and implemented Prisma ORM operations.
+• Integrated Better Auth with authentication and server-side authorization.
+• Built protected administrative operations for products, categories, brands, inventory, and storefront content.
+• Implemented validated customer purchase-request processing and lifecycle handling.
+• Added historical product and pricing snapshots, Cloudinary media management, and first-party analytics.
+• Coordinated technical requirements across the application with a focus on data integrity and reliable database operations.`,
+    outcomes: `• Provides bilingual Arabic RTL and English LTR storefront experiences with next-intl.
+• Supports product search and filtering by hardware specifications, brand, condition, availability, and price.
+• Handles dual-currency pricing and customer purchase requests without online checkout or payments.
+• Provides protected product-management APIs and administrative workflows.
+• Supports Cloudinary product media and first-party business reporting.
+• Uses server-side validation, transactional workflows, historical snapshots, and consistent database operations.`,
+    limitations: `• The platform is request-driven and does not include shopping-cart, online-payment, or automated-checkout functionality.
+• Customer account registration is not part of the described workflow.
+• The project uses Next.js Server Actions and Route Handlers rather than a separately hosted backend service.`,
+    deployment: "",
+  },
+  "pixel-store": {
+    status: "active",
+    title: "Pixel Store",
+    description: `Pixel Store is a live, bilingual electronics catalog and customer inquiry platform developed for a real retail business.
+
+As Project Owner and Backend Engineer, Ahmad focused on technical planning, backend architecture, API development, authentication, database operations, and coordination of product requirements. The platform uses Next.js and TypeScript with a custom serverless REST-style API layer, Better Auth, Prisma, and Neon PostgreSQL.
+
+The customer-facing application provides Arabic and English interfaces with RTL/LTR support, product discovery, search, filtering, pricing, and inquiry submission. Its business workflow is inquiry-driven and does not use conventional online checkout.`,
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "Serverless APIs",
+      "PostgreSQL",
+      "Prisma",
+      "Better Auth",
+      "Zod",
+    ],
+    images: [
+      "/images/pixel-store/1.png",
+      "/images/pixel-store/2.png",
+      "/images/pixel-store/3.png",
+      "/images/pixel-store/4.png",
+      "/images/pixel-store/5.png",
+    ],
+    responsibilities: `Role: Project Owner & Backend Engineer
+
+• Owned project planning, requirements gathering, and technical coordination.
+• Designed the serverless backend architecture and REST-style API contracts.
+• Developed Next.js Route Handlers for product management and customer inquiries.
+• Implemented PostgreSQL data modeling and Prisma database operations with Neon.
+• Integrated Better Auth and protected administrative endpoints.
+• Applied Zod validation, server-side business rules, transactions, and optimistic concurrency handling.
+• Coordinated frontend requirements with backend implementation and business workflows.`,
+    outcomes: `• Supports bilingual Arabic/English storefront experiences with RTL/LTR layouts.
+• Provides product discovery, search, filtering, pricing, and inquiry submission.
+• Persists customer inquiries with validated server-side processing.
+• Preserves historical product and pricing snapshots for inquiry records.
+• Uses server-authoritative data handling and protected product-management APIs.`,
+    limitations: `• The full admin UI integration for product-management APIs remains incomplete.
+• The platform is inquiry-driven and does not provide online payments, a shopping cart, or automated checkout.
+• No separately hosted backend service is used; the API layer is implemented with Next.js Route Handlers.`,
+    deployment: "",
+  },
   "jobby-finder": {
+    status: "archived",
     title: "Jobby Finder",
     description: `Jobby Finder is a React web application that connects developers with companies. Developers can create profiles, highlight their skills, and explore job listings, while companies can post opportunities, manage applications, and discover relevant talent.
 
@@ -365,6 +572,7 @@ The project focuses on clean navigation, responsive design, and a straightforwar
     deployment: "https://jobs-application-main.vercel.app/",
   },
   laploby: {
+    status: "archived",
     title: "E-commerce Store Template",
     description: `This project is a simple e-commerce platform designed for easy product browsing without requiring users to create an account or log in. Products are organized into categories and brands, and each product includes a direct WhatsApp contact option for quick communication with the seller.
 
@@ -405,6 +613,7 @@ The store also includes an FAQ section and an admin panel for adding, editing, o
     deployment: "https://laplobby.vercel.app/",
   },
   dashstack: {
+    status: "archived",
     title: "DashStack",
     description: `DashStack is a responsive product management dashboard built with React, Node.js, and Tailwind CSS. It helps admins manage warehouse inventory by adding, updating, deleting, categorizing, and organizing products.
 
@@ -435,6 +644,7 @@ The interface is designed to streamline product handling and keep inventory work
     deployment: "https://dash-stack-two.vercel.app/",
   },
   "qa-stuff": {
+    status: "active",
     title: "Quality Assurance Samples",
     description: `QA Samples highlights practical Quality Assurance work through test plans, test cases, test scripts, execution flows, and automation examples. It includes materials created with tools such as Qase, Playwright, Cypress, Postman, and JMeter.
 
@@ -468,6 +678,7 @@ The collection demonstrates both manual and automated testing approaches, includ
     deployment: "",
   },
   "product-owner-stuff": {
+    status: "active",
     title: "Systems Analysis and Management",
     description: `A collection of systems analysis and management samples, including workflow diagrams, process mappings, and project planning insights created with modern product and collaboration tools.`,
     technologies: [
@@ -492,6 +703,7 @@ The collection demonstrates both manual and automated testing approaches, includ
     deployment: "",
   },
   "portfolio-template": {
+    status: "active",
     title: "Portfolio Template",
     description: `This Portfolio Template uses Next.js for fast, SEO-friendly pages and Tailwind CSS for modern, responsive design. It includes reusable sections for projects, about content, and contact information, making it easy to customize and deploy on platforms like Vercel.`,
     technologies: ["Next.js", "React", "Tailwind CSS", "Lucide", "GitHub", "Vercel"],
@@ -501,6 +713,7 @@ The collection demonstrates both manual and automated testing approaches, includ
     deployment: "",
   },
   "ai-powered-qa-agent": {
+    status: "active",
     title: "AI-Powered QA Automation Agent",
     description: `AI-Powered QA Automation Agent is a local-first QA automation system that adds an intelligence and orchestration layer to Playwright. It keeps Playwright as the deterministic browser execution engine while using reusable Flow Profiles, structured planning, runtime data propagation, evidence capture, and optional visual validation to guide execution.
 
@@ -546,6 +759,14 @@ The project uses Ollama-hosted models rather than paid cloud LLM APIs. Guided fl
 export type ProjectId = keyof typeof projectsDetails;
 
 export const projectIds = Object.keys(projectsDetails) as ProjectId[];
+
+export const activeProjectIds = projectsInfo
+  .filter((project) => project.visible)
+  .map((project) => project.id as ProjectId);
+
+export const activeProjectsInfo = projectsInfo.filter(
+  (project) => project.visible
+);
 
 export const educationInfo = {
   name: "Computer and Automation Engineering",
