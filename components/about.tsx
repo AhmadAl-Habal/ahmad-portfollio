@@ -49,7 +49,7 @@ export default function About() {
             <div className="flex items-center gap-2">
               <Phone className="h-4 w-4 text-primary" aria-hidden="true" />
               <Link
-                href={`tel:+963${aboutMeInfo.phone}`}
+                href={`tel:+963${aboutMeInfo.phone.replace(/\s/g, "")}`}
                 className="transition-colors hover:text-primary"
               >
                 (+963) {aboutMeInfo.phone}

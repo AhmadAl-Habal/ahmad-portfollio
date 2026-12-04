@@ -63,6 +63,17 @@ export default function Experience() {
                         </p>
                       )}
 
+                      {"website" in exp && exp.website && (
+                        <a
+                          href={exp.website}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-sm text-muted-foreground underline-offset-4 hover:text-primary hover:underline"
+                        >
+                          {exp.website.replace(/^https?:\/\//, "")}
+                        </a>
+                      )}
+
                       {exp.location && (
                         <p className="text-sm text-muted-foreground">
                           {exp.location}

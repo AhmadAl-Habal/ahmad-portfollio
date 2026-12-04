@@ -144,7 +144,7 @@ export default function Contact() {
                   <div>
                     <p className="text-sm text-muted-foreground">Phone</p>
                     <Link
-                      href={`tel:+963${contactMeInfo.phone}`}
+                      href={`tel:+963${contactMeInfo.phone.replace(/\s/g, "")}`}
                       className="font-medium transition-colors hover:text-primary"
                     >
                       (+963) {contactMeInfo.phone}
